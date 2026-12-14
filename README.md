@@ -1,4 +1,4 @@
-#Days 9 to 12 Programs – Academy JDBC Management
+Days 9 to 12 Programs – Academy JDBC Management
 Runnable console CRUD project using your existing MySQL `academy_db` database.
 
 ## Requirements
